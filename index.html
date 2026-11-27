@@ -150,6 +150,12 @@
       font-weight:700;text-align:center
     }
 
+    /* Program schedule */
+    table.schedule td{vertical-align:top}
+    table.schedule td .affil{color:#555;font-size:.9rem}
+    table.schedule tr.sched-session td{background:var(--accent-color);color:#fff;font-weight:700}
+    table.schedule tr.sched-break td{background:#f5f5f5;color:#555;font-style:italic}
+
     .tba{color:#00695c;font-weight:600}
     .note{font-size:.92rem;color:#555;margin-top:1rem}
 
@@ -431,8 +437,8 @@
         </li>
       </ol>
       <p class="note">
-        Short papers will be presented as talks; posters as lightning talks and posters. The
-        presentation order will appear in the program.
+        Short papers will be presented as talks; posters will be on display during the break
+        and lunch. The presentation order is listed in the <a href="#program">program</a>.
       </p>
     </section>
 
@@ -529,7 +535,7 @@
       <h3>Common Guidelines</h3>
       <ul class="bullets">
         <li><strong>Review:</strong> each submission is peer-reviewed by at least three program-committee members. Reviewing is single-blind. Selection is based on technical quality, relevance to the workshop theme, and potential to spark discussion.</li>
-        <li><strong>Presentation:</strong> accepted short papers will be presented as talks; accepted poster abstracts will be presented as lightning talks and posters.</li>
+        <li><strong>Presentation:</strong> accepted short papers will be presented as talks; accepted poster abstracts will be presented as posters.</li>
         <li><strong>In-person presentation required:</strong> every accepted contribution must be presented <strong>in person</strong> by one of its authors. Virtual presentations are not permitted.</li>
         <li><strong>Registration:</strong> each accepted paper must be covered by a <strong>full registration for the main HiPC 2026 conference</strong>.</li>
         <li><strong>Publication:</strong> accepted short papers will be included in the <strong>HiPC Workshops (HiPCW 2026) proceedings</strong>, a dedicated volume with its own ISBN; eligible papers are also submitted to the <strong>IEEE Xplore Digital Library</strong> after the conference. Authors who prefer not to publish may <strong>opt out</strong> at the camera-ready stage and present their work at the workshop only, retaining full freedom to submit extended versions elsewhere. Poster abstracts are presentation-only and do not appear in the proceedings.</li>
@@ -539,19 +545,101 @@
 
     <section id="program">
       <h2>Program</h2>
-      <!-- Additional invited talks (e.g. an India-based author of a paper at a premier
-           venue) may be added here once speakers are confirmed. -->
       <p>
-        ROCS 2026 is a half-day workshop combining invited talks, peer-reviewed short contributions,
-        and industry engagement, comprising two keynotes — one academic and one industry —
-        presentations of accepted short
-        papers, lightning talks and posters, and industry technical talks.
+        ROCS 2026 is a half-day workshop on <strong>Wednesday, December 16, 2026</strong>, combining
+        an academic keynote, an industry keynote, an invited talk, and presentations of the six
+        accepted short papers. Posters will be on display during the break and lunch.
       </p>
-      <!-- TODO: replace with the schedule table (see the 2025 page) once the program is finalized -->
-      <div class="tba-block">
-        TBA
-        <span>The detailed schedule will be announced here.</span>
-      </div>
+      <p class="note">Tentative schedule; minor changes are possible. All times are IST.</p>
+      <table class="schedule">
+        <colgroup>
+          <col style="width:15%"><col style="width:15%"><col style="width:40%"><col style="width:30%">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>Type</th>
+            <th>Title</th>
+            <th>Speaker / Authors</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="sched-session">
+            <td colspan="4">Session 1</td>
+          </tr>
+          <tr>
+            <td>09:00 – 09:05</td>
+            <td>Opening</td>
+            <td>Opening Remarks</td>
+            <td>Organizers</td>
+          </tr>
+          <tr>
+            <td>09:05 – 09:45</td>
+            <td>Academic Keynote</td>
+            <td>AI is everywhere: Where is EDA?</td>
+            <td>Anupam Chattopadhyay<br><span class="affil">Nanyang Technological University, Singapore</span></td>
+          </tr>
+          <tr>
+            <td>09:45 – 10:00</td>
+            <td>Short Paper</td>
+            <td>From Specification to Vitis HLS: A Bounded LLM Agent for Image-Processing Pipelines</td>
+            <td>Adithya Kishor, Varun Shastry, Aditya R Shankar, Sajiv Singh, Suresh Purini</td>
+          </tr>
+          <tr>
+            <td>10:00 – 10:15</td>
+            <td>Short Paper</td>
+            <td>An HLS-Based FPGA Accelerator for LLaMA-2 Inference on Zynq UltraScale+ MPSoC: A Measured Case Study</td>
+            <td>Mohammad Salik Dev, Anand Joshi, Binod Kumar</td>
+          </tr>
+          <tr>
+            <td>10:15 – 10:30</td>
+            <td>Short Paper</td>
+            <td>Accelerating Quantized Transformer-Based DNA Basecalling Inference on Edge FPGAs</td>
+            <td>Mohammed Sahel, Madhura Purnaprajna</td>
+          </tr>
+          <tr class="sched-break">
+            <td>10:30 – 11:00</td>
+            <td colspan="3">Break</td>
+          </tr>
+          <tr class="sched-session">
+            <td colspan="4">Session 2</td>
+          </tr>
+          <tr>
+            <td>11:00 – 11:40</td>
+            <td>Industry Keynote</td>
+            <td><span class="tba">Title to be announced</span></td>
+            <td>Joe Williams<br><span class="affil">Vimanic Systems</span></td>
+          </tr>
+          <tr>
+            <td>11:40 – 12:15</td>
+            <td>Invited Talk</td>
+            <td>Towards Real-time AI at the Edge</td>
+            <td>Viktor K. Prasanna<br><span class="affil">University of Southern California</span></td>
+          </tr>
+          <tr>
+            <td>12:15 – 12:30</td>
+            <td>Short Paper</td>
+            <td>FINN-MP: Resource-Efficient and High-Throughput Mixed-Precision Dataflow CNN Accelerators</td>
+            <td>M A Muneeb, Ayush Kumar Sinha, Rajesh Kedia</td>
+          </tr>
+          <tr>
+            <td>12:30 – 12:45</td>
+            <td>Short Paper</td>
+            <td>NOVA: An Output-Stationary INT8 CNN Accelerator for Edge Inference</td>
+            <td>Vedant Pahariya, Sujith Kumar Nadendla, Rithik Reddy Pallla, Priyesh Shukla</td>
+          </tr>
+          <tr>
+            <td>12:45 – 13:00</td>
+            <td>Short Paper</td>
+            <td>RISC-V Based CNN Accelerator SoC on FPGA Using Chisel</td>
+            <td>Adithya R Prabhu, Nalesh S, Kala S</td>
+          </tr>
+          <tr class="sched-break">
+            <td>13:00</td>
+            <td colspan="3">Lunch</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="people">
